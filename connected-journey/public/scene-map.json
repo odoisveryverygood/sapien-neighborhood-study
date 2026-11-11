@@ -1,0 +1,131 @@
+{
+  "status": "illustrative",
+  "duration": 74,
+  "shots": [
+    {
+      "start": 0,
+      "end": 34,
+      "firstFrame": 0,
+      "endFrameExclusive": 816,
+      "label": "The parent journey",
+      "records": [
+        "ILL-A-P01"
+      ],
+      "status": "illustrative",
+      "contributes": "Circumstances, alternatives, visible Standard choice and later routine."
+    },
+    {
+      "start": 34,
+      "end": 36,
+      "firstFrame": 816,
+      "endFrameExclusive": 864,
+      "label": "Other lives",
+      "records": [],
+      "status": "illustrative",
+      "contributes": "Moves from one person to contrasting authored contexts, not a population estimate."
+    },
+    {
+      "start": 36,
+      "end": 40.5,
+      "firstFrame": 864,
+      "endFrameExclusive": 972,
+      "label": "photographer",
+      "records": [
+        "ILL-A-P02"
+      ],
+      "status": "illustrative",
+      "contributes": "Visible contrasting action, contextual belongings and sample reason."
+    },
+    {
+      "start": 40.5,
+      "end": 45,
+      "firstFrame": 972,
+      "endFrameExclusive": 1080,
+      "label": "owner",
+      "records": [
+        "ILL-A-P03"
+      ],
+      "status": "illustrative",
+      "contributes": "Visible contrasting action, contextual belongings and sample reason."
+    },
+    {
+      "start": 45,
+      "end": 48,
+      "firstFrame": 1080,
+      "endFrameExclusive": 1152,
+      "label": "Change one payment",
+      "records": [
+        "ILL-A-P01",
+        "ILL-B-P01"
+      ],
+      "status": "illustrative",
+      "contributes": "An authored visual rewind returns the key to its display, then changes the payment and resets the decision clock."
+    },
+    {
+      "start": 48,
+      "end": 54,
+      "firstFrame": 1152,
+      "endFrameExclusive": 1296,
+      "label": "P01 paired choices",
+      "records": [
+        "ILL-A-P01",
+        "ILL-B-P01"
+      ],
+      "status": "illustrative",
+      "contributes": "Same profile and local clock; shows a changed choice."
+    },
+    {
+      "start": 54,
+      "end": 59,
+      "firstFrame": 1296,
+      "endFrameExclusive": 1416,
+      "label": "P02 paired choices",
+      "records": [
+        "ILL-A-P02",
+        "ILL-B-P02"
+      ],
+      "status": "illustrative",
+      "contributes": "Same profile and local clock; shows an unchanged choice."
+    },
+    {
+      "start": 59,
+      "end": 64,
+      "firstFrame": 1416,
+      "endFrameExclusive": 1536,
+      "label": "P03 paired choices",
+      "records": [
+        "ILL-A-P03",
+        "ILL-B-P03"
+      ],
+      "status": "illustrative",
+      "contributes": "Same profile and local clock; shows an unchanged choice."
+    },
+    {
+      "start": 64,
+      "end": 70,
+      "firstFrame": 1536,
+      "endFrameExclusive": 1680,
+      "label": "What the comparison distinguishes",
+      "records": [
+        "ILL-A-P01",
+        "ILL-B-P01",
+        "ILL-A-P02",
+        "ILL-B-P02",
+        "ILL-A-P03",
+        "ILL-B-P03"
+      ],
+      "status": "illustrative",
+      "contributes": "Illustrative within-model movement versus an additional person taking a new lease; includes the person staying out."
+    },
+    {
+      "start": 70,
+      "end": 74,
+      "firstFrame": 1680,
+      "endFrameExclusive": 1776,
+      "label": "Research connection",
+      "records": [],
+      "status": "illustrative",
+      "contributes": "Maps the visual comparison to the research loop in PDF pp.2/5/7 without an unsupported model claim."
+    }
+  ]
+}

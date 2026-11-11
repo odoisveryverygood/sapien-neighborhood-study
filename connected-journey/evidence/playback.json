@@ -1,0 +1,21 @@
+{
+  "initialVideoQuality": {
+    "totalVideoFrames": 159,
+    "droppedVideoFrames": 0
+  },
+  "decodedFramesDuringCapture": 1772,
+  "droppedFramesDuringCapture": 0,
+  "kind": "Actual browser playback capture of an illustrative pre-rendered comparison, not real-time 3D or simulation performance",
+  "captureMime": "video/webm;codecs=vp9,opus",
+  "duration": 74,
+  "ended": true,
+  "frames": 4441,
+  "videoWidth": 1920,
+  "videoHeight": 1080,
+  "totalVideoFrames": 1931,
+  "droppedVideoFrames": 0,
+  "waitingEvents": 0,
+  "rafMedian": 16.69999999999709,
+  "rafP95": 18.29999999998836,
+  "wallSeconds": 74.06120000001788
+}

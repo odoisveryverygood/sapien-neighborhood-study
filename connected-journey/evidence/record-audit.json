@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "checks": [
+    "Stable unique IDs",
+    "One response per profile per scenario",
+    "Price-only authored change",
+    "All choices resolve",
+    "Budget consistency",
+    "Changed and unchanged choices included",
+    "All records illustrative",
+    "No approved-study claims",
+    "Counts derived from paired records"
+  ],
+  "status": "illustrative",
+  "unit": "These three authored examples only",
+  "counts": {
+    "A": {
+      "standard": 1,
+      "roomier": 1,
+      "keep": 1
+    },
+    "B": {
+      "standard": 0,
+      "roomier": 2,
+      "keep": 1
+    }
+  },
+  "newLeases": {
+    "A": 2,
+    "B": 2
+  },
+  "changed": [
+    "P01"
+  ],
+  "unchanged": [
+    "P02",
+    "P03"
+  ],
+  "pairs": [
+    {
+      "participantId": "P01",
+      "beforeRecord": "ILL-A-P01",
+      "afterRecord": "ILL-B-P01",
+      "before": "standard",
+      "after": "roomier",
+      "changed": true
+    },
+    {
+      "participantId": "P02",
+      "beforeRecord": "ILL-A-P02",
+      "afterRecord": "ILL-B-P02",
+      "before": "roomier",
+      "after": "roomier",
+      "changed": false
+    },
+    {
+      "participantId": "P03",
+      "beforeRecord": "ILL-A-P03",
+      "afterRecord": "ILL-B-P03",
+      "before": "keep",
+      "after": "keep",
+      "changed": false
+    }
+  ],
+  "recordsSHA256": "02d41d926a61450db662fca7888707eb29e7447bfb5dba615ceb97723bb5b1fd",
+  "interpretation": "Roomier gains one selection by movement from Standard. Two choose a new lease in each version. This is authored arithmetic, not a Sapien finding or real-market incrementality estimate.",
+  "requiredForRealFindings": "Approved profiles, both scenario definitions, paired actions and explanations, outcome records, study sample and methodology."
+}

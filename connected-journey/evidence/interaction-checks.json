@@ -1,0 +1,28 @@
+{
+  "basis": "Observed CUA accessibility states, actual browser playback capture, DOM status, native context screenshot and saved playback frame",
+  "observedViewport": [
+    319,
+    828
+  ],
+  "playPause": "passed",
+  "compareShortcutSeconds": 45,
+  "restartAfterCompletion": "passed: 74 to 0 and playing",
+  "verifiedSeeks": [
+    51.5,
+    57.2,
+    62.2
+  ],
+  "sourceProfilesOpenedCorrectly": [
+    "P01",
+    "P02",
+    "P03"
+  ],
+  "illustrationDisclosure": "visible in player record view and baked film labels",
+  "nativeFilmLink": "Present and targets the same verified playable MP4; native fullscreen was not claimed",
+  "fullscreen": "No enlargement observed in embedded view; inactive icon replaced with Open film link",
+  "capture": "completed; zero video frames dropped, no waiting events during the captured run",
+  "finalPausedTime": 51.5,
+  "contextScreenshot": "browser-comparison.png",
+  "videoFrameScreenshot": "browser-comparison-frame.png",
+  "limitations": "Video playback and UI checks only. No real-time 3D, live model or actual-study validation."
+}

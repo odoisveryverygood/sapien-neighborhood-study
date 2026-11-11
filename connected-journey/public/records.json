@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "status": "illustrative",
+  "title": "Who changes their choice when Roomier costs less?",
+  "provenance": {
+    "approvedStudyId": null,
+    "approvedStudyRecords": [],
+    "origin": "Authored demonstration, not a Sapien run, prediction or empirical finding.",
+    "brief": "Sapien_Understanding_World_Models.pdf",
+    "briefPages": [2, 4, 5, 7, 8],
+    "movement": "Authored kinematic hand performances. A shared licensed hand mesh is used as a stand-in for the illustrative profiles; these are not three validated full-character performances."
+  },
+  "researchQuestion": "Does reducing Roomier's monthly payment recruit another new-lease buyer, or move someone between the two offered models?",
+  "choices": {
+    "standard": {"label": "Standard", "key": "blue"},
+    "roomier": {"label": "Roomier", "key": "grey"},
+    "keep": {"label": "Keep current car", "key": "existing"}
+  },
+  "scenarios": [
+    {"id": "A", "label": "Original offer", "monthlyPayments": {"standard": 425, "roomier": 540}, "currency": "USD", "otherTerms": "Held identical by authorship; no complete real financing contract is modeled."},
+    {"id": "B", "label": "Lower Roomier payment", "monthlyPayments": {"standard": 425, "roomier": 440}, "currency": "USD", "otherTerms": "Held identical by authorship; no complete real financing contract is modeled."}
+  ],
+  "participants": [
+    {"id": "P01", "label": "The parent", "context": "Two schoolbags; current lease ends in five months.", "monthlyLimit": 450, "priority": "Would prefer the additional room in the illustrative Roomier offer if its payment fits the existing limit.", "contextSource": "Conceptual parent journey in PDF p.4; schoolbags, amounts and priority are authored."},
+    {"id": "P02", "label": "The photographer", "context": "Camera equipment to carry; considering a replacement.", "monthlyLimit": 600, "priority": "Prefers Roomier for the authored equipment-carrying need.", "contextSource": "Invented profile and props; not an observed respondent or tested cargo-capacity claim."},
+    {"id": "P03", "label": "The current owner", "context": "Current car is paid off and still meets their needs.", "monthlyLimit": null, "priority": "Keeps the current car rather than starting either new lease.", "contextSource": "Invented profile; includes the keep-current option requested by PDF p.2."}
+  ],
+  "responses": [
+    {"id": "ILL-A-P01", "participantId": "P01", "scenarioId": "A", "choice": "standard", "explanation": "The $425 Standard fits the authored $450 monthly limit; the $540 Roomier does not.", "visual": "Takes the blue Standard key; later the blue car is at home.", "status": "illustrative"},
+    {"id": "ILL-B-P01", "participantId": "P01", "scenarioId": "B", "choice": "roomier", "explanation": "At $440, Roomier now fits the same $450 limit and is the authored preferred option.", "visual": "At the same decision moment, takes the grey Roomier key and leaves the blue key behind.", "status": "illustrative"},
+    {"id": "ILL-A-P02", "participantId": "P02", "scenarioId": "A", "choice": "roomier", "explanation": "The $540 Roomier already fits the authored $600 limit and equipment-carrying priority.", "visual": "Takes the grey Roomier key beside the camera-equipment case.", "status": "illustrative"},
+    {"id": "ILL-B-P02", "participantId": "P02", "scenarioId": "B", "choice": "roomier", "explanation": "Still chooses Roomier; the lower payment changes the price paid, not this choice.", "visual": "The same grey-key action replays on the same local decision clock.", "status": "illustrative"},
+    {"id": "ILL-A-P03", "participantId": "P03", "scenarioId": "A", "choice": "keep", "explanation": "The paid-off current car still meets the authored need; declines both new leases.", "visual": "Collects their existing key; both offer keys remain on the desk.", "status": "illustrative"},
+    {"id": "ILL-B-P03", "participantId": "P03", "scenarioId": "B", "choice": "keep", "explanation": "The cheaper offer does not change this authored keep-current decision.", "visual": "The same existing-key action replays; both offer keys remain.", "status": "illustrative"}
+  ],
+  "interpretationLimits": [
+    "Three deliberately authored examples are not a sample estimate, market share, causal estimate or population forecast.",
+    "The scenario is a comparison of illustrative authored responses, not an executed model intervention.",
+    "The counterfactual returns to the same decision moment before either lease choice; it is not a second purchase after the earlier home scene.",
+    "The term new lease means a new contract for either offered model, not a new category customer or incremental real-market demand.",
+    "Motives are authored explanations, not inferred thoughts or explanations returned by Sapien.",
+    "Real findings require approved paired profiles, scenario terms, action records, explanations, outcomes and an appropriate study population."
+  ]
+}

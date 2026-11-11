@@ -1,0 +1,18 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "nb_frames": "288"
+    }
+  ],
+  "format": {
+    "duration": "12.000000",
+    "size": "3104201"
+  },
+  "fullDecode": "passed",
+  "sha256": "32d84e543225b272a4a7873fdc1c3f731723efb50395c6637587620b31d124a3"
+}

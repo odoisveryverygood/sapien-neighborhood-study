@@ -1,35 +1,39 @@
 # Project status
 
-The current deliverable is a ten-second illustrative character performance test in `character-study/`. The earlier neighborhood prototype remains in the repository as a separate version.
+Updated November 10, 2026. Work in progress for review.
 
-## Implemented
+## Available now
 
-- A continuous three-shot moment: compare a $540 offer and a written $450 limit, move the offer aside, release it and look up across the counter.
-- Revised gaze and eyelid behavior, brow/lash detail, collar continuity, baked cloth movement, nail surfaces and relaxed hand motion.
-- A runnable local browser player with playback, seeking, restart, fullscreen and source disclosure.
-- A 1920 × 1080, 24 fps master; an actual browser recording; source code; rendering references; and credits.
-- A full browser pass that decoded 240 source frames with zero dropped video frames and one startup waiting event. These are video-playback measurements.
+- `connected-journey/`: 74-second pre-rendered illustrative car-choice film and local browser player.
+- One parent’s circumstances, alternatives, visible Standard-key choice and later home routine.
+- Photographer and paid-off-owner examples, then aligned paired responses to a changed offer.
+- Three authored profiles and six sample responses; scene-to-record mapping and computed illustrative counts.
+- Playback, pause, seeking, restart, comparison shortcut, source disclosure and contextual record inspection.
+- A verified master, actual browser recording, playback measurements and review notes.
+- Separate photographic-performer and filmed-footage tests in `production-tests/`.
 
-## Not implemented or not established
+## Verified technical scope
 
-- A live simulation, backend connection, explorable 3D world or interactive scenario execution.
-- A complete character history or a connected journey through changing circumstances and settings.
-- A definite chosen alternative or consequence. The paper gesture alone does not establish rejection or another final outcome.
-- Population-level patterns, comparable scenario results or a research conclusion.
-- Actual approved study records in the current character scene. The person, values and response are illustrative.
-- Photographic close-up quality, broad emotional performance, dialogue, walking or vehicle interaction.
-- A standalone reconstruction of the rendered scene from this checkout. The packed scene, raw assets, motion inputs and some prepared scenes are not included; see [rendering prerequisites](character-study/RENDERING.md).
-- A hosted deployment or an official production release.
+The master is 1920 × 1080, 24 fps, 1,776 frames and 74 seconds, with full decoding checked. Some source material is upscaled; this is not a native full-resolution guarantee for every shot. The saved browser test reached the end with zero dropped frames and zero waiting events during capture. These are historical playback measurements, not real-time 3D or model benchmarks.
 
-## Remaining work
+The separate photographic test is 1280 × 720, 137 frames and approximately 5.71 seconds; its motion remains provisional. The filmed-footage edit is 1280 × 720, 288 frames and 12 seconds; it passed full decoding. Neither has been integrated into the main journey.
 
-1. Ground the experience in one clear research question and appropriate source records.
-2. Establish the person's relevant history, needs and changing circumstances visually.
-3. Show the alternatives encountered, an observable choice and what follows it.
-4. Connect individual journeys to population patterns or a sourced finding, and support any scenario comparison with records from both conditions.
-5. Resolve the close-up asset/performance limitations before expanding; validate each additional action and maintain identity, lighting and scale across settings.
-6. Implement the agreed interaction model beyond replaying a movie, then audit the complete experience for clarity and source accuracy.
+## Not established or implemented
 
-## Current review scope
+- Final cinematic quality, convincing full-character performances or a finished visual explanation.
+- Three fully cast people in the main film. Supporting examples use hand stand-ins.
+- Actual approved Sapien study findings, representative population estimates or real consumer behavior.
+- A live simulation/backend, new scenario execution or a freely navigable world in the current film player.
+- Complete consistent filmed coverage of the full person/history/choice/aftermath sequence.
+- A self-contained rebuild of all Blender scenes. Player code and rendered review assets are included; private/raw production dependencies are not.
+- A hosted deployment or official production release.
 
-The current test supports feedback on the character, staging and one limited gesture. It does not demonstrate the full World Models process. A working video player and passing playback checks do not establish cinematic realism or a completed research explanation.
+## Next production work
+
+1. Validate a consistent performer pipeline through the entire journey, including meaningful interaction with the actual props.
+2. Fill visual coverage gaps before replacing any section; keep character identity and history consistent.
+3. Reduce explanatory text by making circumstances, alternatives and consequences visible.
+4. Replace authored examples with approved records when available, preserving their provenance and study limits.
+5. Audit the complete sequence for clarity, continuity, visual quality and claims before calling it finished.
+
+Free/local tools only are authorized for further production. No paid generation beyond the previously approved free test has been submitted.

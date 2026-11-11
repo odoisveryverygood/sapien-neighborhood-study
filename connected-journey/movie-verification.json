@@ -1,0 +1,47 @@
+{
+  "fullDecode": "passed",
+  "frames": 1776,
+  "fps": 24,
+  "duration": 74,
+  "masterSize": [
+    1920,
+    1080
+  ],
+  "newHandRenderSize": [
+    1920,
+    1080
+  ],
+  "newHandCrop": [
+    0,
+    0,
+    1690,
+    950
+  ],
+  "newHandCropUpscaled": true,
+  "editRecipeSHA256": "d6b0009cd430dfffbf7190275651887ee24b7102299d6d29cabd4333a1d1908f",
+  "movieSHA256": "21978453d45719aa4c1fa3584db3b1adf6c32618df884923c7893df1bee17b28",
+  "prefixSHA256": "92b6c496c2796bcd3bf64c8b20f43f9a979bc2bb6bfcd93a1cbc7027e8b71005",
+  "recordsSHA256": "02d41d926a61450db662fca7888707eb29e7447bfb5dba615ceb97723bb5b1fd",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "1776"
+      },
+      {
+        "codec_name": "aac",
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "3469"
+      }
+    ],
+    "format": {
+      "duration": "74.000000",
+      "size": "30455431"
+    }
+  }
+}
