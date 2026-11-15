@@ -1,8 +1,25 @@
 # Sapien visual prototypes
 
-The latest review is a 74-second illustrative car-choice journey, with a local browser player, three sample profiles and a comparison between two offers. The story now extends beyond the earlier ten-second gesture test. The visual treatment and character quality still need work; this is not a finished production experience or an actual Sapien study.
+## Latest review — World Models film v5
 
-## Review the latest version
+The selected current preview is a **39.9-second illustrative World Models film** with a matched price comparison, a second unchanged response and a replacement soundtrack. It is a work in progress: the character animation is still awkward, some interactions do not read naturally, and the visual identity is not approved or production-ready. No real study findings or live simulation are represented.
+
+- **[Watch/download the selected preview](world-models-film-v5/media/landscape.mp4)**
+- [Review package and local playback](world-models-film-v5/README.md)
+- [What works and what remains](world-models-film-v5/REVIEW.md)
+- [Editable scene source](world-models-film-v5/src/) · [Claims](world-models-film-v5/CLAIMS.md) · [Credits](world-models-film-v5/CREDITS.md)
+
+![Selected review frames](world-models-film-v5/review-frames.jpg)
+
+Music: “Allada” by Kevin MacLeod (incompetech.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Edited for this film.
+
+---
+
+# Earlier car-choice and neighborhood prototypes
+
+The earlier review is a 74-second illustrative car-choice journey, with a local browser player, three sample profiles and a comparison between two offers. The story now extends beyond the earlier ten-second gesture test. The visual treatment and character quality still need work; this is not a finished production experience or an actual Sapien study.
+
+## Review the earlier car-choice version
 
 ```sh
 node connected-journey/server.mjs

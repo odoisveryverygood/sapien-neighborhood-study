@@ -1,0 +1,22 @@
+{
+  "name": "world-models-film-v5",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Illustrative Sapien World Models film (The same morning, twice). Offline frame-stepped render. Not part of the production site.",
+  "scripts": {
+    "film": "vite --port 5260 --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "render": "bash tools/make-film.sh"
+  },
+  "dependencies": {
+    "n8ao": "^2.0.1",
+    "postprocessing": "^6.39.6",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.7"
+  }
+}

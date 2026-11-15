@@ -1,3 +1,9 @@
+# Current review status
+
+Updated November 14, 2026. The latest selected review is [World Models film v5](world-models-film-v5/README.md): a 39.9-second illustrative film plus editable source. Character animation and story readability remain unfinished. See its [specific limitations](world-models-film-v5/REVIEW.md). No approved study findings, live model execution, official brand approval or hosted deployment are claimed.
+
+## Historical status of the separate car-choice prototype
+
 # Project status
 
 Updated November 10, 2026. Work in progress for review.
