@@ -1,6 +1,19 @@
 # Sapien visual prototypes
 
-## Latest review — World Models film v5
+## New visual and animation test — revision 3
+
+A focused **18.7-second silent comparison** with a replacement character, revised animation and cleaner presentation. It shows the same person choosing differently after one price changes. This is a work-in-progress visual test, not a finished brand release, actual study or live simulation. It does not yet include the longer journey or contrasting population responses.
+
+- **[Watch/download the new silent test](world-models-visual-test-r3/media/comparison-silent.mp4)**
+- [What it shows and what remains](world-models-visual-test-r3/README.md) · [Credits](world-models-visual-test-r3/CREDITS.md)
+
+![New visual test frames](world-models-visual-test-r3/review-frames.jpg)
+
+The longer v5 film remains available below. These are separate review versions; the new test does not replace the full journey.
+
+---
+
+## Longer journey review — World Models film v5
 
 The selected current preview is a **39.9-second illustrative World Models film** with a matched price comparison, a second unchanged response and a replacement soundtrack. It is a work in progress: the character animation is still awkward, some interactions do not read naturally, and the visual identity is not approved or production-ready. No real study findings or live simulation are represented.
 
