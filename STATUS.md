@@ -1,5 +1,9 @@
 # Current review status
 
+Updated November 24, 2026. The latest uploaded artifact is the [12-second objects-led revision-6 excerpt](world-models-objects-rev6/README.md). It is an unapproved illustrative edit proof. Phone readability, food/cloth materials and the connected journey remain unfinished. The longer revised parts are not included in this update. No actual study findings, live execution or finished-brand claims are made.
+
+## Earlier review status
+
 Updated November 14, 2026. The latest selected review is [World Models film v5](world-models-film-v5/README.md): a 39.9-second illustrative film plus editable source. Character animation and story readability remain unfinished. See its [specific limitations](world-models-film-v5/REVIEW.md). No approved study findings, live model execution, official brand approval or hosted deployment are claimed.
 
 ## Historical status of the separate car-choice prototype

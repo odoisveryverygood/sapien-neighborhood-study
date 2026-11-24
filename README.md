@@ -1,6 +1,19 @@
 # Sapien visual prototypes
 
-## New visual and animation test — revision 3
+## Latest review — objects-led World Models excerpt, revision 6
+
+A **12-second silent edit proof** showing a basket-based illustrative scenario comparison: one authored resident changes their selection after a jar price changes, while another keeps their choice. This is an unfinished visual prototype, not an approved brand film, actual study or live simulation.
+
+- **[Watch/download the latest excerpt](world-models-objects-rev6/media/review-excerpt-12s.mp4)**
+- [What it shows, limitations and verification](world-models-objects-rev6/README.md)
+
+![Latest actual review frames](world-models-objects-rev6/review-frames.png)
+
+The context needs stronger phone-size readability, produce remains stylised, and the connected journey is still being revised. Older versions below are preserved as separate experiments.
+
+---
+
+## Earlier visual and animation test — revision 3
 
 A focused **18.7-second silent comparison** with a replacement character, revised animation and cleaner presentation. It shows the same person choosing differently after one price changes. This is a work-in-progress visual test, not a finished brand release, actual study or live simulation. It does not yet include the longer journey or contrasting population responses.
 
